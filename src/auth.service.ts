@@ -12,7 +12,7 @@ export class AuthService {
 
   // --- CONFIGURATION (Replace with your actual credentials later) ---
   // 1. Get this from the Google Cloud Console after setting up OAuth 2.0
-  private GOOGLE_CLIENT_ID = 'YOUR_GOOGLE_CLIENT_ID';
+  private GOOGLE_CLIENT_ID = '857045461768-8o8j5k39tplbbu4gbd4jm6rj6armtd4c.apps.googleusercontent.com';
   // 2. Get this from deploying your Google Apps Script as a Web App
   private WEB_APP_URL = 'YOUR_WEB_APP_URL';
 
